@@ -1,0 +1,11 @@
+# Python 运行缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE 本地配置
+.idea/
+
+# 本地运行密钥与私有配置
+.env
+*.local.ini

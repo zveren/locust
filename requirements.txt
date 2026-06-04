@@ -1,0 +1,17 @@
+# 当前 Locust 项目按 import 推导出的第三方依赖。
+# 在项目根目录执行：
+#   pip install -r requirements.txt
+
+# Locust 压测框架。
+locust>=2.0.0
+
+# JSONPath 响应断言工具。
+jsonpath>=0.82
+
+# Excel 数据驱动读取工具。
+# 注意：xlrd 2.x 已移除 .xlsx 支持，locust/locust2 需要读取 Interfacedocument.xlsx。
+xlrd==1.2.0
+
+# 企业微信通知等辅助 HTTP 请求。
+requests>=2.28.0
+urllib3>=1.26.0
